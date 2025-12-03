@@ -1,0 +1,9 @@
+{
+  "name": "is-prime-souhayl",
+  "version": "1.0.0",
+  "description": "Check if a number is prime - by Souhayl",
+  "main": "index.js",
+  "keywords": ["prime", "math", "number", "souhayl", "algorithm"],
+  "author": "Souhayl",
+  "license": "MIT"
+}
